@@ -1,0 +1,46 @@
+"""
+Operation    Average case      Worst case
+
+Copy          O(n)              O(n)
+Append[1]     O(1)              O(1)
+Pop last      O(1)              O(1)
+Pop intermidate   O(n)          O(n)
+Insert        O(n)              O(n)
+Get item      O(1)              O(1)
+set item      O(1)              O(1)
+delete item   O(n)              O(n)
+Iteration     O(n)              O(n)
+Get slice     O(k)              O(k)
+Del slice     O(n)              O(n)
+Set slice     O(K + n)          O(K + n)
+Extend        O(k)              O(k)
+Sort          O(n log n)        O(n log n)
+Multiply      O(nk)             O(nk)
+x in s        O(n)             
+min(s),max(s) O(n)             
+Length        O(1)              O(1)
+
+
+
+Sets:
+Operation    Average case      Worst case
+
+x in s          O(1)              O(n)
+
+
+Dicts:
+Operation    Average case      Worst case
+
+k in d          O(1)              O(n)
+Copy[3]         O(n)              O(n)
+Get item        O(1)              O(n)
+set item[1]     O(1)              O(n)
+delete item     O(1)              O(n)
+iteration[3]    O(n)              O(n)
+
+
+"""
+
+
+
+
