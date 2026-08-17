@@ -1,0 +1,37 @@
+"""
+Time complexity :
+- Rate of increase in time with respect to input size.
+- Always calculate TC in terms of worst case,
+- Avoid the constant values,
+- Avoid lower bound,
+
+Bog-Oh Notation :
+- O ( ) -> your time taken.
+- worst case,
+- Upper bound,
+
+Theta :
+- θ  ,
+- Average case ,
+
+Omega :
+- Ω ,
+- Best case,
+- Lower bound,
+
+
+
+Space complexity :
+- Memory space ,
+- Auxiliary space (the extra space used to solve the problem) + input space (the space used to store the input ).
+- Do not chnage the input until asked,
+- Used to show with Big-Oh notation,
+
+example:
+ x = 5, y = 10, z = 15
+ total = x+ y+ z
+ print(total)
+
+here x, y ,z -> is input space ,
+total -> it is auxiliary space,
+"""
